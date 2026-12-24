@@ -31,7 +31,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
+- Solution URL: [Loopstudios Landing Page on GitHub](https://github.com/MartheAudrey/Frontend-Mentor/tree/main/loopstudios-landing-page-main)
 - Live Site URL: [Loopstudios Landing Page by Maen](https://loopstudios-landing-page-by-maen.netlify.app/)
 
 ## My process
